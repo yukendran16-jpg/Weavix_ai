@@ -1,0 +1,6 @@
+{
+  "name": "Weavix AI",
+  "description": "Multi-Agent Intelligent Handloom Inspection Platform for quality inspection, defect detection, and repair solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
